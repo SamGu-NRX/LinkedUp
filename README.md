@@ -3,7 +3,6 @@
 <p align="center">
   <strong>Professional connections, without the BS.</strong><br>
   The antithesis of LinkedIn – real-time, genuine professional connections via sleek UI, effective AI-powered smart matching, and live voice/video calls.<br>
-<!--   <a href="https://devpost.com/software/linkedup-d5slpu?ref_content=user-portfolio&ref_feature=in_progress">HackTAMS 2025 Project</a> -->
 </p>
 
 ---
@@ -158,7 +157,7 @@ We employ a combination of **xgBoost** (for our “PTM” pipeline) and vector-b
 
 ## Lessons Learned
 
-- **API Integration:** Mastering Clerk and Stream in a fast-paced hackathon environment.
+- **API Integration:** Mastering Clerk and Stream in a fast-paced development environment.
 - **Team Collaboration:** Effective communication and problem-solving under pressure.
 - **Scalability Concerns:** Designing an app that's both scalable and modifiable for future growth.
 - **Real-Time Tech:** Handling live calls and ML matching in a production-like setting.
